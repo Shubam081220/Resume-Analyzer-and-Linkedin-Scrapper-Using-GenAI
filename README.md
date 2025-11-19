@@ -57,7 +57,7 @@ pip install selenium
 
 To use this project, follow these steps:
 
-1. Clone the repository: ```https://github.com/gopiashokan/AI-Powered-Resume-Analyzer-and-LinkedIn-Scraper-with-Selenium.git```
+1. Clone the repository: ```https://github.com/Shubam081220/Resume-Analyzer-and-Linkedin-Scrapper-Using-GenAI.git```
 2. Install the required packages: ```pip install -r requirements.txt```
 3. Run the Streamlit app: ```streamlit run app.py```
 4. Access the app in your browser at ```http://localhost:8501```
@@ -94,17 +94,9 @@ To use this project, follow these steps:
 
 <br />
 
-🚀 **Streamlit application:** [https://huggingface.co/spaces/gopiashokan/Resume-Analyzer-AI](https://huggingface.co/spaces/gopiashokan/Resume-Analyzer-AI)
-
-<br />
-
 **Selenium-Powered LinkedIn Data Scraping:**
 - Utilizing Selenium and a Webdriver automated test tool, this feature enables users to input job titles, automating the data scraping process from LinkedIn. The scraped data includes crucial details such as company names, job titles, locations, URLs, and comprehensive job descriptions.
 - This streamlined process enables users to easily review scraped job details and apply for positions, simplifying their job search and application experience.
-
-<br />
-
-🎥 **Project Demo Video:** [https://youtu.be/wFouWeK7NPg](https://youtu.be/wFouWeK7NPg)
 
 <br />
 
@@ -122,9 +114,9 @@ This project is licensed under the MIT License. Please review the LICENSE file f
 
 **Contact**
 
-📧 Email: gopiashokankiot@gmail.com 
+📧 Email: shubamlunawat@gmail.com 
 
-🌐 LinkedIn: [linkedin.com/in/gopiashokan](https://www.linkedin.com/in/gopiashokan)
+🌐 LinkedIn: [linkedin.com/in/shubamlunawat](https://www.linkedin.com/in/shubam-lunawat-46a917289/)
 
 For any further questions or inquiries, feel free to reach out. We are happy to assist you with any queries.
 
